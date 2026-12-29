@@ -380,7 +380,7 @@ def ATLAS_model_search(s_met, s_grav, s_teff, s_vturb):
             # Estimate distance between current and input vturb:
             c_vturb_diff = np.abs(vturb - s_vturb)
             if c_vturb_diff < vturb_diff:
-                chosen_vturb = c_vturb_diff
+                chosen_vturb = vturb
                 vturb_diff = copy(c_vturb_diff)
         print('\t > For input vturb {} km/s, closest vturb is {} km/s.'.
               format(s_vturb, chosen_vturb))
